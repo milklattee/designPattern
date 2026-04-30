@@ -3,7 +3,9 @@
     "allow": [
       "Bash(./mvnw compile:*)",
       "Bash(mvn compile:*)",
-      "Bash(mvn -q exec:java -Dexec.mainClass=\"org.example.decorator.DecoratorDemo\")"
+      "Bash(mvn -q exec:java -Dexec.mainClass=\"org.example.decorator.DecoratorDemo\")",
+      "mcp__plugin_claude-mem_mcp-search__search",
+      "Bash(mvn:*)"
     ]
   }
 }
